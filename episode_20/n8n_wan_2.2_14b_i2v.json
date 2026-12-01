@@ -345,22 +345,6 @@
       ],
       "id": "2270de9b-391c-48c7-b00e-77198113fc5f",
       "name": "Start the workflow with ComfyUI"
-    },
-    {
-      "parameters": {
-        "content": "# 📚 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Get premium variations of this workflow!\n\n## Be part of a growing community and help us create more content like this",
-        "height": 300,
-        "width": 700,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -900,
-        -640
-      ],
-      "id": "c86ea237-df17-4212-9439-e8c460d3b757",
-      "name": "Sticky Note16"
     }
   ],
   "pinData": {},

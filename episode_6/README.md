@@ -1,9 +1,5 @@
 # Episode 6: Lead generation with X-Ray search and LinkedIn
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw6)
-
-### Be part of a growing community and help us create more content like this
-
 > [!IMPORTANT]  
 > Make sure to replace the `{YOUR_GOOGLE_API_KEY}` and `{YOUR_GOOGLE_CUSTOM_SEARCH_ID}` placeholders in the `Configure` node. Also make sure to replace the `{YOUR_EMAIL}` placeholder in the Gmail node.
 

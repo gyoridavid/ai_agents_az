@@ -1,9 +1,5 @@
 # Episode 7: Creating Youtube short videos using our custom MCP server
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw7)
-
-### Be part of a growing community and help us create more content like this
-
 <table>
   <tr>
     <td style="vertical-align: top;">

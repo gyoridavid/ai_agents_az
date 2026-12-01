@@ -1087,19 +1087,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this",
-        "height": 260,
-        "width": 700,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [-760, 20],
-      "id": "f797011e-1990-45b2-b094-4ff67f973288",
-      "name": "Sticky Note16"
-    },
-    {
-      "parameters": {
         "schemaType": "manual",
         "inputSchema": "{\n    \"type\": \"object\",\n    \"properties\": {\n        \"scenes\": {\n            \"type\": \"array\",\n            \"description\": \"the scenes of the AI video\",\n            \"items\": {\n                \"type\": \"object\",\n                \"properties\": {\n                    \"image_description\": {\n                        \"type\": \"string\",\n                        \"description\": \"the image prompt of the scene for the AI video\"\n                    },\n                    \"video_description\": {\n                        \"type\": \"string\",\n                        \"description\": \"the video prompt of the scene for the AI video\"\n                    },\n                    \"audio_description\": {\n                        \"type\": \"string\",\n                        \"description\": \"the audio prompt of the scene for the AI video\"\n                    }\n                },\n                \"required\": [\n                    \"image_description\",\n                    \"video_description\",\n                    \"audio_description\"\n                ]\n            }\n        }\n    },\n    \"required\": [\n        \"scenes\"\n    ]\n}"
       },

@@ -232,22 +232,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for video automations, support, premium content and more!](https://www.skool.com/ai-agents-az/about)\n\n## premium workflows\n## hosted GPU media server\n## voice cloning\n\n## Long-form video tools like \n### LoFi music video creator\n### Sleep video create",
-        "height": 452,
-        "width": 1292,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -464,
-        -688
-      ],
-      "id": "f2b206e0-a315-4fd5-8ff1-607787390476",
-      "name": "Sticky Note17"
-    },
-    {
-      "parameters": {
         "operation": "binaryToPropery",
         "options": {}
       },

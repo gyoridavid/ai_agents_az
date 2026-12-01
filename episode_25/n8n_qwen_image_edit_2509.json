@@ -311,22 +311,6 @@
       ],
       "id": "1f2c56d8-fa7b-4969-beed-5354cd40d6db",
       "name": "Sticky Note1"
-    },
-    {
-      "parameters": {
-        "content": "# 📚 [Join our Premium AI video generation community!](https://www.skool.com/ai-agents-az/about)\n\n## Create videos and build passive income on YouTube",
-        "height": 156,
-        "width": 1484,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -400,
-        -272
-      ],
-      "id": "6f950cad-64da-4da6-af77-78efed9363d0",
-      "name": "Sticky Note16"
     }
   ],
   "pinData": {},

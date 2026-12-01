@@ -2,10 +2,6 @@
 
 In this video, we are using nanobanana (Google Gemini Flash Image 2.5) to create UGC videos with ElevenLabs, Seedance, Latentsync.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted server
-
 ## Free n8n JSON workflow
 
 - [Workflow: UGC with nanobanana](workflow_ugc_nanobanana.json)

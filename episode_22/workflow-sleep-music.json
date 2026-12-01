@@ -886,22 +886,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for more sleep video automations, support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this\n\n## And get access to our premium workflows and our hosted servers",
-        "height": 372,
-        "width": 1132,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -1280,
-        -1904
-      ],
-      "id": "08b489d0-7d2b-4c4d-9cc0-4adaeb0c500f",
-      "name": "Sticky Note17"
-    },
-    {
-      "parameters": {
         "method": "POST",
         "url": "https://api.elevenlabs.io/v1/music/plan",
         "authentication": "genericCredentialType",

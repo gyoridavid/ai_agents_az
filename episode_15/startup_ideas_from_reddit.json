@@ -14,7 +14,7 @@
     },
     {
       "parameters": {
-        "content": "# Set me up\n1. Setup the Reddit credentials\n2. Feel free to change the order by Reddit category (top, new, best, etc.) - and even the subreddit\n2. If you are our skool community member, replace this node with the Reddit pagination subworflow",
+        "content": "# Set me up\n1. Setup the Reddit credentials\n2. Feel free to change the order by Reddit category (top, new, best, etc.) - and even the subreddit",
         "height": 480,
         "width": 260,
         "color": 3
@@ -631,22 +631,6 @@
       ],
       "id": "bb64d712-46d8-46d4-b158-2f8f0dfe27c7",
       "name": "Sticky Note14"
-    },
-    {
-      "parameters": {
-        "content": "# 📚 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this\n\n## And get access to our premium workflows and servers",
-        "height": 500,
-        "width": 700,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        460,
-        -240
-      ],
-      "id": "68cab941-7e2b-4267-a62f-66108caa8609",
-      "name": "Sticky Note16"
     },
     {
       "parameters": {

@@ -706,22 +706,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this\n\n## And get access to our premium workflows and servers",
-        "height": 340,
-        "width": 700,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -1000,
-        620
-      ],
-      "id": "38be7977-af46-4ce1-878c-7f78639c9c29",
-      "name": "Sticky Note16"
-    },
-    {
-      "parameters": {
         "formTitle": "Create an AI video with Seedance (from Bytedance)",
         "formFields": {
           "values": [

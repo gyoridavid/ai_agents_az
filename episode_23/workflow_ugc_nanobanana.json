@@ -1572,22 +1572,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for more automations, support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this\n\n## And get access to our premium workflows and our hosted servers",
-        "height": 372,
-        "width": 1132,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -1072,
-        -2304
-      ],
-      "id": "289d36f0-063f-4ae7-b1d7-f975f4a19d26",
-      "name": "Sticky Note17"
-    },
-    {
-      "parameters": {
         "method": "POST",
         "url": "https://queue.fal.run/fal-ai/nano-banana/edit",
         "authentication": "genericCredentialType",

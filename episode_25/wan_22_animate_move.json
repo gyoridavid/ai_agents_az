@@ -86,22 +86,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Premium AI video generation community!](https://www.skool.com/ai-agents-az/about)\n\n## Create videos and build passive income on YouTube",
-        "height": 156,
-        "width": 1484,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -400,
-        -272
-      ],
-      "id": "87790ffc-55c0-4cf9-9c60-ab4fe4650154",
-      "name": "Sticky Note16"
-    },
-    {
-      "parameters": {
         "content": "# Prepare data",
         "height": 288,
         "width": 276,

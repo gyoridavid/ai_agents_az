@@ -2,18 +2,6 @@
 
 In this video, we show you how you can run Wan 2.2 from Alibaba on modal.com using ComfyUI and n8n. You can use your $30 free credits you receive every month to generate stunning AI videos.
 
-<table>
-  <tr>
-    <td>
-      <a href="https://www.skool.com/ai-agents-az/about">📚 Join our Skool community for support, premium content and more!</a>
-      <p>Be part of a growing community and help us create more content like this</p>
-    </td>
-    <td>
-      <img width="548" height="596" alt="Screenshot 2025-07-29 at 3 23 33 PM" src="https://github.com/user-attachments/assets/d687b58d-92d0-44c0-93f8-7be23d3cb80c" />
-    </td>
-  </tr>
-</table>
-
 ## Watch the video
 
 [![Wan 2.2 for FREE (NO GPU NEEDED) - Best VEO3 and Seedance alternative (ComfyUI + n8n workflow)](https://img.youtube.com/vi/rZ45_IhojLY/0.jpg)](https://www.youtube.com/watch?v=rZ45_IhojLY)

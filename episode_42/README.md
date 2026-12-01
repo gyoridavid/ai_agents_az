@@ -2,10 +2,6 @@
 
 What if you could turn any idea into a bingeable explainer video automatically? This super simple n8n workflow converts ideas into complete videos with scripts, voiceovers, and visuals. And with a Modal account, you can use Kokoro and Z-Image Turbo for free....
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get the premium version of the explainer video workflow (voice cloning, intro/outro generation, ai image subworkflows and more) and the exclusive content - with the hosted GPU media server
-
 ## Free n8n JSON workflow
 
 - [modal server to create explainer videos](modal_explainer_videos.py)

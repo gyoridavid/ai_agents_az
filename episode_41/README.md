@@ -2,10 +2,6 @@
 
 Alibaba dropped Z-Image-Turbo, a blazing-fast text-to-image model licensed under Apache-2.0, and it's already stealing Flux.2’s spotlight. We put it through a test drive to see if it actually outruns Flux. Plus, get two ways to use Z-Image-Turbo for FREE: using n8n and Modal, or Google Colab...
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted GPU media server
-
 ## Free n8n JSON workflow
 
 - [modal server for z-image-turbo](modal_z_image_fast.py)

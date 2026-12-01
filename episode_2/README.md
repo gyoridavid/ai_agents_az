@@ -1,9 +1,5 @@
 # Episode 2: Automate daily digests using n8n
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw2)
-
-### Be part of a growing community and help us create more content like this
-
 ## Get the resources
 
 - [Workflow: Daily Digest](daily_digest.json)

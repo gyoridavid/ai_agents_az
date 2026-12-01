@@ -2,10 +2,6 @@
 
 Flux.2[dev] was just released - and boy, is it powerful! In this episode, we explore how to integrate Flux.2[dev] into n8n workflows using Cloudflare Workers AI and Fal.ai.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted GPU media server
-
 ## Free n8n JSON workflow
 
 - [n8n workflow: test flux.2[dev]](workflow_test_flux2.json)

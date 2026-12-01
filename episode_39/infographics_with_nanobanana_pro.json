@@ -395,22 +395,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for video automations, support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this\n\n## And get access to our premium workflows and our hosted GPU media server with voice cloning and video tools",
-        "height": 372,
-        "width": 908,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -2096,
-        -528
-      ],
-      "id": "db9dc824-db7b-4b54-8100-a8d5af7e71f8",
-      "name": "Sticky Note17"
-    },
-    {
-      "parameters": {
         "content": "# How to set up this automation?\n\n## 0. Make sure you are using n8n 1.120.4+\n## 1. Create a Google Programmable Search Engine, copy the engine id and set it in the configure me node\n## 2. Create an API key in Google Console and set it in the `Search Google` node\n## 3. Enable the necessary APIs in Google Console and setup Oauth `https://www.googleapis.com/auth/cloud-platform https://www.googleapis.com/auth/generative-language.retriever https://www.googleapis.com/auth/generative-language.tuning` scopes\n## 4. Add the Oauth connection to the `Generate image` node\n## 5. Select the LLM chat model of your choice and connect it to the LLM nodes. Disable the rest.\n## 6. Done! 🎉\n\n## Keep in mind, that with the Programmable Search Engine you have 100 free searches every day\n\n# Resources:\n\n## [Watch the video](https://youtu.be/bj67GH4wdxQ)\n## [Google Programmable API](https://programmablesearchengine.google.com/)\n## [Google Console](https://console.cloud.google.com/apis/credentials)",
         "height": 756,
         "width": 1476,

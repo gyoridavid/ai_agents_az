@@ -2,10 +2,6 @@
 
 In this video, we show you how to use MiniMax’s Hailuo 02, their 2nd generation video AI model, to create AI videos. We created a n8n workflow that you can easily use with a form, or you can transform it into a subworkflow to create a fully automatic AI video factory.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw11)
-
-### Be part of a growing community and help us create more content like this
-
 ## Free n8n JSON workflow
 
 - [Create AI video with MiniMax Hailuo 2](ai_video_with_hailuo.json)

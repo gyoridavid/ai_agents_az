@@ -2,10 +2,6 @@
 
 In this video, we show you how to create viral sleep music videos inspired by trending channels in this faceless niche that have exploded in views and monetized fast.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw11)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted server
-
 ## Free n8n JSON workflow
 
 - [Workflow: Sleep music long-form video creator](workflow-sleep-music.json)

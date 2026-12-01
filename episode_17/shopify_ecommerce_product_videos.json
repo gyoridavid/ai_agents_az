@@ -1459,22 +1459,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this",
-        "height": 260,
-        "width": 700,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -540,
-        260
-      ],
-      "id": "b9526699-6155-43e5-a53e-a48b78e0800e",
-      "name": "Sticky Note16"
-    },
-    {
-      "parameters": {
         "assignments": {
           "assignments": [
             {

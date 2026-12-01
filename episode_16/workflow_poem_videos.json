@@ -1171,22 +1171,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this",
-        "height": 260,
-        "width": 700,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        2140,
-        -1940
-      ],
-      "id": "135d6870-d780-492b-88c9-aef20c7faa34",
-      "name": "Sticky Note16"
-    },
-    {
-      "parameters": {
         "content": "# 6. Schedule with Postiz ⚠️",
         "height": 820,
         "width": 880,

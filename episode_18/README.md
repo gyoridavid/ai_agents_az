@@ -2,10 +2,6 @@
 
 In this video, we show you how to create TikTok scary story videos using Together AI, our AI Agents No-Code Tools media server, and original stories using Reddit inspiration. Once you’ve configured this n8n workflow, simply fill out a form with background music and a voice sample, and it automatically creates your desired outcome, with your art style and story instructions across multiple scenes.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get premium variations of the workflows, support, live events and more
-
 ## Free n8n JSON workflow
 
 - [Scary stories workflow](scary_stories_tiktok_workflow.json)

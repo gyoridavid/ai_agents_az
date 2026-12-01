@@ -4,10 +4,6 @@ In this video, we show you how to find winning startup ideas on autopilot, sourc
 
 Make sure to always validate the ideas before you start building it.
 
-## [📚 Join our Skool community for support, premium versions of this workflow and more!](https://www.skool.com/ai-agents-az/about)
-
-### Be part of a growing community and help us create more content like this
-
 ## Free n8n JSON workflow
 
 - [Workflow: Generate startup ideas from reddit](startup_ideas_from_reddit.json)

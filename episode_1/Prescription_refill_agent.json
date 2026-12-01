@@ -171,18 +171,6 @@
           "name": "Notion"
         }
       }
-    },
-    {
-      "parameters": {
-        "content": "# 🚀 [Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?w1)\n\n## Help us to create more content like this",
-        "height": 220,
-        "width": 800
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [-380, -320],
-      "id": "5e25fdd1-5be8-4d94-8e70-9dcb9597e967",
-      "name": "Sticky Note"
     }
   ],
   "pinData": {},

@@ -2,10 +2,6 @@
 
 In this video, we show you how to use Bytedance’s Seedance to create AI videos. We created the ultimate n8n workflow — simply fill out a form with the video details you want, and the workflow automatically creates your desired outcome, with character and background consastency for multiple scenes. Plus, it renders videos in parallel, making the whole execution a lot faster.
 
-## [📚 Join our Skool community for support, premium versions of this workflow and more!](https://www.skool.com/ai-agents-az/about)
-
-### Be part of a growing community and help us create more content like this
-
 ## Free n8n JSON workflow
 
 - [Seedance n8n workflow to generate AI videos](ai_video_with_seedance.json)

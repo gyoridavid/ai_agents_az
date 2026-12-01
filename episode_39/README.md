@@ -2,10 +2,6 @@
 
 In this episode, we explore how to leverage Nano Banana Pro to create stunning infographics effortlessly.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted GPU media server
-
 ## Free n8n JSON workflow
 
 - [n8n workflow: Create infographics with Nano Banana Pro](infographics_with_nanobanana_pro.json)

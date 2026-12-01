@@ -1,9 +1,5 @@
 # Episode 8: Creating an AI influencer on Instagram using n8n
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw8)
-
-### Be part of a growing community and help us create more content like this
-
 ## Free n8n JSON workflow
 
 - [Instagram AI influencer n8n workflow](instagram_ai_influencer.json)

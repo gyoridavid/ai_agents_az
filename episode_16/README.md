@@ -1,9 +1,5 @@
 # Episode 16: Create short poem videos for TikTok
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw11)
-
-### Be part of a growing community and help us to create more content like this
-
 ## Free n8n JSON workflow
 
 - [Workflow: create portait poem videos](workflow_poem_videos.json)

@@ -2,10 +2,6 @@
 
 Create your own AI influencers with this free n8n workflow. It uses fal.ai's Veo 3.1 and nanobanana models to generate images and captions, then posts them to Instagram.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw11)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted GPU media server
-
 ## Free n8n JSON workflow
 
 - [n8n workflow: influencer machine](workflow-influencer-machine.json)

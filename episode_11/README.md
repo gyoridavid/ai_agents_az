@@ -3,10 +3,6 @@
 In this episode, we show you how we built an AI short video maker factory that publishes short videos to Youtube, and you can configure it to publish to TikTok only using free tools.
 You can run this whole automation on your machine.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about?gw11)
-
-### Be part of a growing community and help us create more content like this
-
 ## Free n8n JSON workflow
 
 - [Motivational shorts creator workflow](workflow_motivational_shorts.json)

@@ -84,22 +84,6 @@
     },
     {
       "parameters": {
-        "content": "# 📚 [Join our Skool community for video automations, support, premium content and more!](https://www.skool.com/ai-agents-az/about?w9)\n\n## Be part of a growing community and help us create more content like this\n\n## And get access to our premium workflows and our hosted GPU media server with voice cloning and video tools",
-        "height": 372,
-        "width": 924,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -2336,
-        -1312
-      ],
-      "id": "f22f7089-45f4-461d-b211-9e5dd17e47eb",
-      "name": "Sticky Note18"
-    },
-    {
-      "parameters": {
         "method": "POST",
         "url": "={{ $('Setup defaults').first().json.MODAL_SERVER_URL }}/generate-video",
         "sendBody": true,

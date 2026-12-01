@@ -2,10 +2,6 @@
 
 Viral bodycam videos have been around for a while, but Sora 2 took them to a whole new level. Want to get in on the action? Create your own AI bodycam shorts — shaky cam and all — with this easy n8n workflow.
 
-## [📚 Join our Skool community for support, premium content and more!](https://www.skool.com/ai-agents-az/about)
-
-### Get the premium versions of the workflows and the exclusive content - with the hosted GPU media server
-
 ## Free n8n JSON workflow
 
 - [n8n workflow: Viral bodycam footage creator with Sora 2](n8n_viral_bodycam_footage_creator.json)
